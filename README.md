@@ -28,12 +28,3 @@ TelemetrySimulator (pure Kotlin)  ──►  FlightViewModel (StateFlow)  ──
 3. Press **Run** on an emulator or phone.
 4. Tests: `./gradlew test`
 
-## Build checklist (do these yourself, in order)
-
-- [ ] Day 1: open, sync, run on emulator. Read each file and explain it in one sentence in `NOTES.md`.
-- [ ] Run the unit tests; add one test of your own (e.g., battery never goes below 0).
-- [x] Add a **low-battery auto return home** rule (e.g., under 20%) and a test for it.
-- [ ] Add a **waypoint mission**: tap the map to add points; the drone visits them in order.
-- [ ] Draw a **direction arrow** on the drone dot using its heading.
-- [ ] (Stretch) Render the path in **OpenGL ES** instead of Canvas.
-- [ ] Record a screen GIF for this README.
